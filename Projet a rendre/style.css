@@ -1,0 +1,150 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Évite que padding/margin affecte la largeur */
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  background-color: ghostwhite; /* Couleur claire par défaut */
+  height: 125px;
+  align-items: center;
+}
+
+.bloc-1, .bloc-2, .bloc-3 {
+  width: calc(100% / 3); /* Divise le header en 3 parties égales */
+}
+
+.bloc-2 {
+  display: flex;
+  justify-content: center;
+}
+
+/* MAIN 1 : Pokémon + description */
+.main {
+  display: flex;
+  margin-top: 50px;
+  background-color: darkorchid;
+  padding: 20px;
+}
+
+.bloc3 {
+  width: 25%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bloc4 {
+  width: 65%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-left: 20px;
+}
+
+.description {
+  margin-bottom: 10px;
+  text-decoration: underline;
+}
+
+.pokedesc {
+  line-height: 1.5;
+}
+
+/* MAIN 2 : Stats + évolution */
+.main2 {
+  display: flex;
+  margin-top: 50px;
+  background-color: darkturquoise;
+  padding: 20px;
+}
+
+.bloc5 {
+  width: 300px;
+}
+
+.bloc6 {
+  width: 500px;
+  margin-left: 20px;
+}
+
+.bloc7 img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* MAIN 3 : Jeux */
+.main3 {
+  display: flex;
+  flex-direction: column;
+  margin-top: 50px;
+  padding-left: 150px;
+}
+
+.jeux img {
+  margin-right: 10px;
+  margin-top: 10px;
+  height: 250px;
+}
+
+/* MAIN 4 : Faiblesses et résistances */
+.main4 {
+  display: flex;
+  flex-direction: column;
+  margin-left: 150px;
+  margin-top: 30px;
+}
+
+.fr {
+  display: flex;
+  gap: 50px;
+}
+
+.faiblesse {
+  background-color: crimson;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.resistance {
+  background-color: green;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+
+/* DARK MODE */
+body.dark {
+  background-color: black;
+  color: white;
+}
+
+body.dark .header {
+  background-color: black;
+}
+
+body.dark .main,
+body.dark .main2,
+body.dark .main3,
+body.dark .main4 {
+  background-color: black;
+}
+
+body.dark h1,
+body.dark h2,
+body.dark h3,
+body.dark p,
+body.dark li {
+  color: white;
+}
+
+body.dark .faiblesse {
+  background-color: darkred;
+}
+
+body.dark .resistance {
+  background-color: darkgreen;
+}
